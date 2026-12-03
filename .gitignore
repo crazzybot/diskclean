@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+.venv/
+
+# Private notes, not published
+private/

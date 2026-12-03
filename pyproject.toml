@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diskclean"
+version = "0.1.0"
+description = "Find and remove developer caches and stale build output on macOS"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Alexei Pogrebtsov" }]
+requires-python = ">=3.9"
+keywords = ["macos", "disk", "cleanup", "cache", "developer-tools"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Filesystems",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/crazzybot/diskclean"
+Issues = "https://github.com/crazzybot/diskclean/issues"
+Changelog = "https://github.com/crazzybot/diskclean/blob/main/CHANGELOG.md"
+
+[project.scripts]
+diskclean = "diskclean:main"
+
+[tool.setuptools]
+py-modules = ["diskclean"]
